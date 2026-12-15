@@ -1,0 +1,6 @@
+{
+  "name": "Detektif Sains: Besaran & Pengukuran - SMPN 10 Jember",
+  "description": "Media pembelajaran interaktif berbasis STEM dengan Lab Maya pengukuran benda beraturan dan tak beraturan untuk IPA Kelas 7 SMP Negeri 10 Jember.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
